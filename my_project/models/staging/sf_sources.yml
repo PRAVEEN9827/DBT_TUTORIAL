@@ -1,0 +1,8 @@
+version: 2
+
+sources:
+  - name: SOURCE_DATA
+    tables:
+      - name: sf_first_model
+      - name: sf_second_model
+       

@@ -1,0 +1,38 @@
+==================== 2025-12-22T19:02:27.873081Z | 019b4771-04f7-7c70-bde0-3ccdf1731e0d ====================
+19:02:27.878748 [info ]: Installing dbt project and profile setup
+19:02:28.003140 [info ]: Info Created .vscode/extensions.json with dbt extension recommendation
+19:02:28.047856 [info ]: Success Project created successfully!
+19:02:28.048286 [info ]: Info Project name: jaffle_shop
+19:02:28.048619 [info ]: Info Project directory: jaffle_shop
+19:02:28.049389 [info ]: Info Setting up your profile...
+19:02:28.078038 [info ]: Info Creating new profile...
+19:02:34.322145 [info ]: No dbt_cloud.yml found - proceeding without cloud pre-population
+19:07:33.038654 [info ]: Success Profile written to C:\Users\DUDAM PRAVEEN KUMAR\.dbt\profiles.yml
+19:07:33.039366 [info ]: Validating profile inputs, adapters, and connection
+
+19:07:33.039678 [info ]: dbt-fusion 2.0.0-preview.89
+19:07:33.045425 [info ]: Started loading project
+19:07:33.093249 [info ]: Loading ~/.dbt/profiles.yml
+19:07:33.115558 [info ]: Finished loading project [  0.07s]
+19:07:33.120369 [info ]: Started debugging
+19:07:33.120742 [info ]: Debugging profile: dev
+19:07:33.120963 [info ]: Debugging dbt version: 2.0.0-preview.89
+19:07:33.121630 [info ]: Debugging platform: windows x86_64 (windows)
+19:07:33.122838 [info ]: Debugging adapter type: snowflake (remote)
+19:07:33.210717 [info ]: Debugging dependencies:
+  git: OK
+19:07:33.216427 [info ]: Debugging connection:
+  "account": "ZHVJHSC-BS41262",
+  "user": "PRAWIN123",
+  "database": "SNOWFLAKE_DBT_PRAC",
+  "warehouse": "SNOWFLAKE_LEARNING_WH",
+  "schema": "SOURCE_DATA",
+  "role": "ACCOUNTADMIN"
+19:07:35.332531 [debug]: Query executed on node unknown:
+select 1 as id
+19:07:35.617899 [info ]: Debugging connection test: OK
+19:07:35.619996 [info ]: Debugged All checks passed!
+19:07:35.620630 [info ]: Finished debugging [  2.50s]
+19:07:36.679226 [info ]: 
+==================== Execution Summary =====================
+Finished 'init' successfully for target 'dev' [5m 9s]

@@ -1,0 +1,13 @@
+my_project:
+  target: dev
+  outputs:
+    dev:
+      type: snowflake
+      account: ZHVJHSC-BS41262
+      user: PRAWIN123
+      password: Dudam123456789
+      database: SNOWFLAKE_DBT_PRAC
+      schema: SOURCE_DATA
+      role: ACCOUNTADMIN
+      warehouse: SNOWFLAKE_LEARNING_WH
+      threads: 4

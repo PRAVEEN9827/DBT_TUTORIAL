@@ -1,0 +1,13 @@
+[0m15:51:24.920758 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CDFE11DD50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CD818457D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CD81845950>]}
+
+
+============================== 15:51:24.928823 | c673ee4f-ab08-40de-97e6-831989f76f73 ==============================
+[0m15:51:24.928823 [info ] [MainThread]: Running with dbt=1.11.0-rc4
+[0m15:51:24.938647 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\DUDAM PRAVEEN KUMAR\\.dbt', 'use_colors': 'True', 'invocation_command': 'dbt ', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'c:\\Users\\DUDAM PRAVEEN KUMAR\\DBT_TUTORIAL\\my_project\\dbt_internal_packages\\dbt-adapters\\logs'}
+[0m15:51:25.404776 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'c673ee4f-ab08-40de-97e6-831989f76f73', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CD829AB250>]}
+[0m15:51:25.518867 [info ] [MainThread]: Warning: No packages were found in packages.yml
+[0m15:51:25.524739 [info ] [MainThread]: Warning: No packages were found in packages.yml
+[0m15:51:25.531557 [debug] [MainThread]: Command `cli deps` succeeded at 15:51:25.528294 after 0.77 seconds
+[0m15:51:25.532904 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CD8187A0D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CD81820B90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CDFA9E46D0>]}
+[0m15:51:25.536650 [debug] [MainThread]: Flushing usage events
+[0m15:51:27.417537 [debug] [MainThread]: An error was encountered while trying to flush usage events

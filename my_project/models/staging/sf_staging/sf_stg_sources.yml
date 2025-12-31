@@ -1,0 +1,16 @@
+version: 2
+
+sources:
+  - name: RAW
+    database: SNOWFLAKE_DBT_PRAC
+    schema: RAW
+    tables:
+      - name: customers
+      - name: products
+      - name: orders
+      - name: order_items
+      - name: sellers 
+      - name: shipments 
+      - name: coupons
+      - name: coupon_assignments
+      - name: inventory

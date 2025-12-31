@@ -1,0 +1,60 @@
+version: 2
+
+models:
+  - name: sf_stg_customers
+    columns:
+      - name: customer_id
+        tests:
+          - not_null
+          - unique
+
+  - name: sf_stg_orders
+    columns:
+      - name: order_id
+        tests:
+          - not_null
+
+  - name: sf_stg_coupons
+    columns:
+      - name: coupon_id
+        tests:
+          - not_null
+          - unique
+
+  - name: sf_stg_order_items
+    columns:
+      - name: order_id
+        tests:
+          - not_null
+  - name: sf_stg_seller
+    columns:  
+      - name: seller_id
+        tests:
+          - not_null
+          - unique      
+  - name: sf_stg_shipments
+    columns:  
+      - name: shipment_id
+        tests:
+          - not_null
+          - unique 
+  - name: sf_stg_inventory
+    columns:  
+      - name: inventory_id
+        tests:
+          - not_null
+          - unique  
+  - name: sf_stg_coupon_assignments
+    columns:  
+      - name: coupon_assignment_id
+        tests:
+          - not_null
+          - unique  
+  - name: sf_stg_products
+    columns:  
+      - name: product_id
+        tests:
+          - not_null
+          - unique  
+        
+

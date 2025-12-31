@@ -1,0 +1,21 @@
+version: 2
+
+sources:
+  - name: SOURCE_DATA
+    tables:
+      - name: sf_first_model
+      - name: sf_second_model
+
+  - name: RAW
+    database: SNOWFLAKE_DBT_PRAC
+    schema: RAW
+    tables:
+      - name: customers
+      - name: products
+      - name: orders
+      - name: order_items
+      - name: sellers 
+      - name: shipments 
+      - name: coupons
+      - name: coupon_assignments
+      - name: inventory
